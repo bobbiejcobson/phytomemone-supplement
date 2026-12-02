@@ -1,0 +1,30 @@
+# Phytomem One Product Guide
+
+> Independent, affiliate-funded information page about Phytomem One, a botanical and seaweed tablet dietary supplement marketed for brain health, memory and focus. Not the manufacturer or seller. Facts checked 2 December 2026.
+
+## Key facts
+- Form and serving: tablets (label, product page); one daily with food per the seller FAQ, which refers to a capsule.
+- Supply: 30 tablets per bottle per the label image.
+- Allergens: no allergen statement published; contains seaweed- and citrus-derived ingredients and xylitol.
+- No clinical trial of the finished product was found.
+- The order page states savings figures that do not match its stated $99 regular price.
+- Listed ingredients: Saffron Extract (Crocus sativus); Fucoxanthin (Japanese sea kelp); Fucoidan (Japanese sea kelp); Oleuropein (olive leaf extract); Berberine HCl; Ceylon Cinnamon Bark (Cinnamomum verum); Corosolic Acid (banaba leaf); Kudzu Flower Extract; Morosil (Sicilian red orange extract); Xylitol
+- Package prices shown: 2 Bottles $79/bottle ($9.95 Shipping), 3 Bottles $69/bottle (FREE Shipping), 6 Bottles $49/bottle (FREE Shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Retailer: BuyGoods
+
+## Main pages
+- [Home](https://phytomemone-supplement.vercel.app/): overview and product information
+- [Ingredients](https://phytomemone-supplement.vercel.app/#ingredients): published ingredients and amounts
+- [Comparison](https://phytomemone-supplement.vercel.app/#comparison): how to compare it with other supplements
+- [Pricing](https://phytomemone-supplement.vercel.app/#pricing): package options
+- [FAQ](https://phytomemone-supplement.vercel.app/#faq): 10 questions
+- [Sources](https://phytomemone-supplement.vercel.app/#sources): educational resources
+
+## Legal
+- [Privacy Policy](https://phytomemone-supplement.vercel.app/privacy-policy/)
+- [Terms of Use](https://phytomemone-supplement.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://phytomemone-supplement.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://phytomemone-supplement.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://phytomemone-supplement.vercel.app/shipping-policy/)
+- [Refund Policy](https://phytomemone-supplement.vercel.app/refund-policy/)
